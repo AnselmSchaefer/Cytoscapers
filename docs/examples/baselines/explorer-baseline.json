@@ -1,0 +1,283 @@
+{
+  "kind": "unmodified-explorer-baseline",
+  "recordedAt": "2026-12-27T16:28:55.098Z",
+  "machine": {
+    "os": "linux 7.3.6-11-omarchy",
+    "cpuModel": "11th Gen Intel(R) Core(TM) i5-11400H @ 2.70GHz",
+    "logicalCpus": 12
+  },
+  "versions": {
+    "node": "v26.13.1",
+    "rustc": "rustc 1.99.1 (58cf8f9c3 2026-10-13)",
+    "firefox": "Mozilla Firefox 164.0a1",
+    "cytoscapeJs": "3.35.1"
+  },
+  "browserFlags": {
+    "binary": "/home/anselm/Projects/firefox-components-v4/obj-opt/dist/bin/firefox",
+    "args": [
+      "--no-remote",
+      "--headless"
+    ],
+    "prefs": {
+      "javascript.options.wasm_components": true,
+      "javascript.options.experimental.wasm_esm_integration": true,
+      "layout.frame_rate": 0
+    }
+  },
+  "workload": {
+    "generator": "clustered spanning tree + n/4 extra links (xorshift32)",
+    "seed": 7,
+    "viewportCssPx": {
+      "width": 958,
+      "height": 598
+    },
+    "labels": "none",
+    "warmup": "500 ms post-load settle; per-step 50-200 ms settle",
+    "samples": {
+      "filterSteps": [
+        20,
+        40,
+        60,
+        80,
+        30,
+        0
+      ],
+      "hoverProbes": 5,
+      "highlightProbes": 3,
+      "hopProbes": 3,
+      "wheelZoomDeltas": [
+        -240,
+        -240,
+        240,
+        240
+      ],
+      "animateWindowMs": {
+        "10k": 4000,
+        "50k": 8000,
+        "1M": 8000
+      },
+      "summaryStatistic": "median per operation (except animate fps over last 30 frames)"
+    }
+  },
+  "sourceChecksums": {
+    "graph-explorer-Cytoscapejs/web/data.js": "feb814a5fe0b5ff21e1a3abc5918d116d38e48fbba243dcb3b0ed0d70cce0885",
+    "graph-explorer-Cytoscapejs/web/app.js": "0625cf90ddef0a8efd6c1119bc6ad86e14e3daaa196357019295fa5d9ae848dd",
+    "graph-explorer-Cytoscapejs/scripts/bench.mjs": "5032085e399b13c39b6c97aca2eaa63602291345f95d52b7c8b302b5f344f205",
+    "graph-explorer-rust/src/graph.rs": "63a7d4c13043331595f79f5de4b3144024efa0f233d3a3a722b5ea0c9be1790d",
+    "graph-explorer-rust/src/render.rs": "61d8306f7de3cb9f1257220cabb1cddf35b66675d5e04280e093e929d74362b9",
+    "graph-explorer-rust/web/graph.wasm": "040b3388e750259ada16cdc840bbce687059ad26a2ef1f4aeb3edbb5d6bf65a3",
+    "graph-explorer-rust/scripts/bench.mjs": "5032085e399b13c39b6c97aca2eaa63602291345f95d52b7c8b302b5f344f205"
+  },
+  "results": {
+    "cytoscape_10k": {
+      "project": "graph-explorer-cytoscapejs",
+      "nodes": 10000,
+      "load": {
+        "genMs": 7.559999999999491,
+        "loadMs": 1803.9400000000005,
+        "firstRenderMs": 32.200000000004366
+      },
+      "filter": {
+        "actionMs": 68.7599999999984,
+        "renderMs": 1198.1000000000058,
+        "dimmed": [
+          1914,
+          4039,
+          6069,
+          8034,
+          2998,
+          0
+        ]
+      },
+      "hover": {
+        "hitMs": 35.2400000000016,
+        "hovered": 6045
+      },
+      "highlight": {
+        "actionMs": 90.34000000000015,
+        "renderMs": 1038.4400000000096,
+        "unfaded": 5
+      },
+      "hops": {
+        "actionMs": 431.4800000000032,
+        "renderMs": 1185.9800000000032,
+        "reached": 10000,
+        "maxHops": 19
+      },
+      "zoom": {
+        "renderMs": 16.880000000113796
+      },
+      "animate": {
+        "fps": 1.1832919181161992
+      }
+    },
+    "rust_10k": {
+      "project": "graph-explorer-rust",
+      "nodes": 10000,
+      "load": {
+        "genMs": 0.4399999999999977,
+        "loadMs": 1.160000000000025,
+        "firstRenderMs": 17.680000000000007
+      },
+      "filter": {
+        "actionMs": 0.03999999999996362,
+        "renderMs": 9.11999999999989,
+        "dimmed": [
+          1914,
+          4039,
+          6069,
+          8034,
+          2998,
+          0
+        ]
+      },
+      "hover": {
+        "hitMs": 0.01999999999998181,
+        "hovered": 6045
+      },
+      "highlight": {
+        "actionMs": 0,
+        "renderMs": 20.26000000000022,
+        "unfaded": 5
+      },
+      "hops": {
+        "actionMs": 0.5199999999999818,
+        "renderMs": 7.7199999999998,
+        "reached": 10000,
+        "maxHops": 19
+      },
+      "zoom": {
+        "renderMs": 18.59999999999991
+      },
+      "animate": {
+        "fps": 17.908309455587396
+      }
+    },
+    "cytoscape_50k": {
+      "project": "graph-explorer-cytoscapejs",
+      "nodes": 50000,
+      "load": {
+        "genMs": 23.940000000000055,
+        "loadMs": 18522.239999999998,
+        "firstRenderMs": 32.580000000019936
+      },
+      "filter": {
+        "actionMs": 190.11999999999534,
+        "renderMs": 2883.12000000001,
+        "dimmed": [
+          9889,
+          20165,
+          30100,
+          40116,
+          15023,
+          0
+        ]
+      },
+      "hover": {
+        "hitMs": 150.70000000000437,
+        "hovered": 49243
+      },
+      "highlight": {
+        "actionMs": 379.3600000000006,
+        "renderMs": 4778.599999999969,
+        "unfaded": 3
+      },
+      "hops": {
+        "actionMs": 2123.5800000000163,
+        "renderMs": 7445.199999999953,
+        "reached": 50000,
+        "maxHops": 19
+      },
+      "zoom": {
+        "renderMs": 448.80000000001746
+      },
+      "animate": {
+        "fps": 0.1936925943573471
+      }
+    },
+    "rust_50k": {
+      "project": "graph-explorer-rust",
+      "nodes": 50000,
+      "load": {
+        "genMs": 64.17999999999995,
+        "loadMs": 35.19999999999993,
+        "firstRenderMs": 136.76
+      },
+      "filter": {
+        "actionMs": 0.1799999999998363,
+        "renderMs": 34.40000000000009,
+        "dimmed": [
+          9889,
+          20165,
+          30100,
+          40116,
+          15023,
+          0
+        ]
+      },
+      "hover": {
+        "hitMs": 0.03999999999996362,
+        "hovered": 49243
+      },
+      "highlight": {
+        "actionMs": 0.03999999999996362,
+        "renderMs": 65.60000000000036,
+        "unfaded": 3
+      },
+      "hops": {
+        "actionMs": 6.180000000000291,
+        "renderMs": 22.079999999999927,
+        "reached": 50000,
+        "maxHops": 19
+      },
+      "zoom": {
+        "renderMs": 71.88000000000011
+      },
+      "animate": {
+        "fps": 14.77390825912416
+      }
+    },
+    "rust_1m_stress": {
+      "project": "graph-explorer-rust",
+      "nodes": 1000000,
+      "load": {
+        "genMs": 980.72,
+        "loadMs": 974.7800000000002,
+        "firstRenderMs": 1436.52
+      },
+      "filter": {
+        "actionMs": 2.6599999999998545,
+        "renderMs": 232.60000000000036,
+        "dimmed": [
+          199957,
+          400324,
+          599844,
+          800546,
+          299974,
+          0
+        ]
+      },
+      "hover": {
+        "hitMs": 0.03999999999996362,
+        "hovered": 991086
+      },
+      "highlight": {
+        "actionMs": 0.5200000000004366,
+        "renderMs": 958.4200000000001,
+        "unfaded": 3
+      },
+      "hops": {
+        "actionMs": 324.7400000000016,
+        "renderMs": 214.73999999999796,
+        "reached": 1000000,
+        "maxHops": 28
+      },
+      "zoom": {
+        "renderMs": 955.0400000000009
+      },
+      "animate": {
+        "fps": 1.186079225347936
+      }
+    }
+  }
+}

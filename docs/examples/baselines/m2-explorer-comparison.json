@@ -1,0 +1,585 @@
+{
+  "kind": "m2-explorer-before-after-comparison",
+  "recordedAt": "2026-12-27T16:54:02.983Z",
+  "runsPerConfig": 5,
+  "alternatingOrder": true,
+  "machine": {
+    "os": "linux 7.3.6-11-omarchy",
+    "cpuModel": "11th Gen Intel(R) Core(TM) i5-11400H @ 2.70GHz",
+    "logicalCpus": 12
+  },
+  "versions": {
+    "node": "v26.13.1",
+    "rustc": "rustc 1.99.1 (58cf8f9c3 2026-10-13)"
+  },
+  "results": {
+    "10k": {
+      "preExtraction": {
+        "buildMs": {
+          "median": 1,
+          "min": 1,
+          "max": 3,
+          "samples": [
+            1,
+            1,
+            1,
+            2,
+            3
+          ]
+        },
+        "firstRenderMs": {
+          "median": 19,
+          "min": 17,
+          "max": 20,
+          "samples": [
+            17,
+            19,
+            19,
+            20,
+            18
+          ]
+        },
+        "filterActionMs": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "samples": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "filterRenderMs": {
+          "median": 5,
+          "min": 5,
+          "max": 6,
+          "samples": [
+            5,
+            5,
+            5,
+            6,
+            6
+          ]
+        },
+        "hoverHitMs": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "samples": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "highlightActionMs": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "samples": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "highlightRenderMs": {
+          "median": 9,
+          "min": 9,
+          "max": 16,
+          "samples": [
+            9,
+            9,
+            16,
+            9,
+            14
+          ]
+        },
+        "hopsActionMs": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "samples": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "hopsRenderMs": {
+          "median": 5,
+          "min": 4,
+          "max": 7,
+          "samples": [
+            5,
+            6,
+            7,
+            5,
+            4
+          ]
+        },
+        "zoomRenderMs": {
+          "median": 7,
+          "min": 7,
+          "max": 11,
+          "samples": [
+            7,
+            10,
+            11,
+            7,
+            7
+          ]
+        },
+        "animateFps": {
+          "median": 89.099,
+          "min": 83.281,
+          "max": 100.014,
+          "samples": [
+            100.014,
+            83.281,
+            84.686,
+            89.099,
+            97.538
+          ]
+        }
+      },
+      "m2Extracted": {
+        "buildMs": {
+          "median": 4,
+          "min": 3,
+          "max": 5,
+          "samples": [
+            3,
+            4,
+            3,
+            5,
+            5
+          ]
+        },
+        "firstRenderMs": {
+          "median": 16,
+          "min": 12,
+          "max": 19,
+          "samples": [
+            16,
+            19,
+            14,
+            12,
+            16
+          ]
+        },
+        "filterActionMs": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "samples": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "filterRenderMs": {
+          "median": 4,
+          "min": 4,
+          "max": 5,
+          "samples": [
+            5,
+            5,
+            4,
+            4,
+            4
+          ]
+        },
+        "hoverHitMs": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "samples": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "highlightActionMs": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "samples": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "highlightRenderMs": {
+          "median": 10,
+          "min": 9,
+          "max": 11,
+          "samples": [
+            11,
+            9,
+            9,
+            10,
+            10
+          ]
+        },
+        "hopsActionMs": {
+          "median": 1,
+          "min": 0,
+          "max": 1,
+          "samples": [
+            1,
+            0,
+            1,
+            1,
+            0
+          ]
+        },
+        "hopsRenderMs": {
+          "median": 4,
+          "min": 4,
+          "max": 5,
+          "samples": [
+            4,
+            4,
+            5,
+            4,
+            4
+          ]
+        },
+        "zoomRenderMs": {
+          "median": 10,
+          "min": 7,
+          "max": 14,
+          "samples": [
+            7,
+            9,
+            14,
+            10,
+            10
+          ]
+        },
+        "animateFps": {
+          "median": 91.72,
+          "min": 81.424,
+          "max": 99.003,
+          "samples": [
+            81.424,
+            83.42,
+            97.257,
+            99.003,
+            91.72
+          ]
+        }
+      },
+      "semantics": {
+        "dimmed": [
+          1914,
+          4039,
+          6069,
+          8034,
+          2998,
+          0
+        ],
+        "hovered": 6045,
+        "unfaded": 5,
+        "reached": 10000,
+        "maxHops": 19
+      }
+    },
+    "50k": {
+      "preExtraction": {
+        "buildMs": {
+          "median": 7,
+          "min": 6,
+          "max": 16,
+          "samples": [
+            7,
+            6,
+            7,
+            16,
+            7
+          ]
+        },
+        "firstRenderMs": {
+          "median": 40,
+          "min": 33,
+          "max": 69,
+          "samples": [
+            35,
+            40,
+            33,
+            69,
+            48
+          ]
+        },
+        "filterActionMs": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "samples": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "filterRenderMs": {
+          "median": 8,
+          "min": 8,
+          "max": 17,
+          "samples": [
+            8,
+            17,
+            8,
+            9,
+            8
+          ]
+        },
+        "hoverHitMs": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "samples": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "highlightActionMs": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "samples": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "highlightRenderMs": {
+          "median": 21,
+          "min": 20,
+          "max": 22,
+          "samples": [
+            22,
+            22,
+            21,
+            20,
+            20
+          ]
+        },
+        "hopsActionMs": {
+          "median": 2,
+          "min": 2,
+          "max": 3,
+          "samples": [
+            3,
+            3,
+            2,
+            2,
+            2
+          ]
+        },
+        "hopsRenderMs": {
+          "median": 8,
+          "min": 7,
+          "max": 11,
+          "samples": [
+            9,
+            11,
+            8,
+            7,
+            8
+          ]
+        },
+        "zoomRenderMs": {
+          "median": 21,
+          "min": 18,
+          "max": 24,
+          "samples": [
+            21,
+            24,
+            18,
+            19,
+            22
+          ]
+        },
+        "animateFps": {
+          "median": 40.427,
+          "min": 36.166,
+          "max": 43.625,
+          "samples": [
+            40.427,
+            38.899,
+            36.166,
+            41.818,
+            43.625
+          ]
+        }
+      },
+      "m2Extracted": {
+        "buildMs": {
+          "median": 16,
+          "min": 14,
+          "max": 19,
+          "samples": [
+            14,
+            17,
+            16,
+            19,
+            15
+          ]
+        },
+        "firstRenderMs": {
+          "median": 45,
+          "min": 34,
+          "max": 51,
+          "samples": [
+            36,
+            45,
+            51,
+            49,
+            34
+          ]
+        },
+        "filterActionMs": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "samples": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "filterRenderMs": {
+          "median": 9,
+          "min": 8,
+          "max": 10,
+          "samples": [
+            9,
+            8,
+            10,
+            9,
+            8
+          ]
+        },
+        "hoverHitMs": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "samples": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "highlightActionMs": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "samples": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "highlightRenderMs": {
+          "median": 22,
+          "min": 20,
+          "max": 27,
+          "samples": [
+            22,
+            27,
+            22,
+            25,
+            20
+          ]
+        },
+        "hopsActionMs": {
+          "median": 2,
+          "min": 2,
+          "max": 3,
+          "samples": [
+            2,
+            3,
+            3,
+            2,
+            2
+          ]
+        },
+        "hopsRenderMs": {
+          "median": 9,
+          "min": 7,
+          "max": 10,
+          "samples": [
+            7,
+            10,
+            9,
+            8,
+            9
+          ]
+        },
+        "zoomRenderMs": {
+          "median": 21,
+          "min": 20,
+          "max": 23,
+          "samples": [
+            20,
+            20,
+            23,
+            22,
+            21
+          ]
+        },
+        "animateFps": {
+          "median": 39.9,
+          "min": 37.659,
+          "max": 42.15,
+          "samples": [
+            42.15,
+            37.659,
+            39.671,
+            40.083,
+            39.9
+          ]
+        }
+      },
+      "semantics": {
+        "dimmed": [
+          9889,
+          20165,
+          30100,
+          40116,
+          15023,
+          0
+        ],
+        "hovered": 49243,
+        "unfaded": 3,
+        "reached": 50000,
+        "maxHops": 19
+      }
+    }
+  }
+}

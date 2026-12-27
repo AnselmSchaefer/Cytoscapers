@@ -1,0 +1,12 @@
+[package]
+name = "webgl2-experiment"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+cytoscapers = { path = "../../crates/cytoscapers", default-features = false }

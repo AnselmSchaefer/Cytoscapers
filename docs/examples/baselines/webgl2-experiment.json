@@ -1,0 +1,68 @@
+{
+  "kind": "m3-webgl2-feasibility-experiment",
+  "recordedAt": "2026-12-27T17:15:04.602Z",
+  "results": {
+    "10k": {
+      "nodes": 10000,
+      "edges": 12494,
+      "viewport": {
+        "width": 814,
+        "height": 432
+      },
+      "glRenderer": "Mesa Intel(R) UHD Graphics (TGL GT1)",
+      "wasmBytes": 235533,
+      "drawCallsPerFrame": 2,
+      "initialNonWhitePixels": 142381,
+      "cameraSweepFrames": 30,
+      "cameraSweepMedianMs": 1,
+      "cameraSweepDistinctHashes": 3,
+      "graphBytesUploadedDuringCameraSweep": 0,
+      "bulkMoveMs": 6,
+      "bulkPositionUploadCalls": 1,
+      "bulkEdgeBytesDuringMove": 0,
+      "bulkMoveChangedPixels": true,
+      "submissionsSkippedWhileLost": 1,
+      "contextRecoveryPassed": true,
+      "cpuFallbackPassed": true,
+      "cpuFallbackNonWhite": 162104,
+      "tenonHostGapsForWebGL2": [
+        "HTMLCanvasElement.getContext currently typed for '2d' only in tenon/wit/deps/wasm-js/global.wit",
+        "Missing WebGL2RenderingContext resource: createShader/shaderSource/compileShader/createProgram/attachShader/linkProgram",
+        "Missing GPU buffer/VAO/texture resources: createBuffer/bufferData, createVertexArray/bindVertexArray/vertexAttribPointer/vertexAttribDivisor, createTexture/texImage2D/texSubImage2D",
+        "Missing draw/state calls: uniform*, clearColor/clear, viewport, enable/blendFunc, drawArrays, drawArraysInstanced",
+        "Missing WebGL context-loss event bindings: webglcontextlost / webglcontextrestored + getExtension"
+      ]
+    },
+    "50k": {
+      "nodes": 50000,
+      "edges": 62487,
+      "viewport": {
+        "width": 814,
+        "height": 432
+      },
+      "glRenderer": "Mesa Intel(R) UHD Graphics (TGL GT1)",
+      "wasmBytes": 235533,
+      "drawCallsPerFrame": 2,
+      "initialNonWhitePixels": 185648,
+      "cameraSweepFrames": 30,
+      "cameraSweepMedianMs": 3,
+      "cameraSweepDistinctHashes": 3,
+      "graphBytesUploadedDuringCameraSweep": 0,
+      "bulkMoveMs": 4,
+      "bulkPositionUploadCalls": 1,
+      "bulkEdgeBytesDuringMove": 0,
+      "bulkMoveChangedPixels": true,
+      "submissionsSkippedWhileLost": 1,
+      "contextRecoveryPassed": true,
+      "cpuFallbackPassed": true,
+      "cpuFallbackNonWhite": 189985,
+      "tenonHostGapsForWebGL2": [
+        "HTMLCanvasElement.getContext currently typed for '2d' only in tenon/wit/deps/wasm-js/global.wit",
+        "Missing WebGL2RenderingContext resource: createShader/shaderSource/compileShader/createProgram/attachShader/linkProgram",
+        "Missing GPU buffer/VAO/texture resources: createBuffer/bufferData, createVertexArray/bindVertexArray/vertexAttribPointer/vertexAttribDivisor, createTexture/texImage2D/texSubImage2D",
+        "Missing draw/state calls: uniform*, clearColor/clear, viewport, enable/blendFunc, drawArrays, drawArraysInstanced",
+        "Missing WebGL context-loss event bindings: webglcontextlost / webglcontextrestored + getExtension"
+      ]
+    }
+  }
+}

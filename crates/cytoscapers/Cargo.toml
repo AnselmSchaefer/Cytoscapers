@@ -1,0 +1,14 @@
+[package]
+name = "cytoscapers"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Headless Rust graph core for Cytoscapers with typed handles, columnar storage, Elements JSON I/O, and atomic edits."
+
+[features]
+default = ["json"]
+json = ["dep:serde", "dep:serde_json"]
+
+[dependencies]
+serde = { workspace = true, optional = true }
+serde_json = { workspace = true, optional = true }

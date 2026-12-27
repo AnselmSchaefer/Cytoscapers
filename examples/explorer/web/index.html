@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Graph Explorer · Cytoscapers M2 (Tender)</title>
+<link rel="stylesheet" href="style.css">
+<body>
+<!-- Firefox components-v4 needs this before ESM Wasm imports (Bug 2104288). -->
+<script>void WebAssembly;</script>
+<script type="module">
+  if (typeof WebAssembly.Component !== "function") {
+    document.body.innerHTML = "<main><h1>Graph explorer · Cytoscapers M2</h1><p>This native component demo requires Firefox components-v4. For standard browsers (Chromium/Safari/stock Firefox), see <code>examples/portable-browser</code>.</p></main>";
+  } else {
+    await import("./graph.wasm");
+  }
+</script>
+</body>
+</html>

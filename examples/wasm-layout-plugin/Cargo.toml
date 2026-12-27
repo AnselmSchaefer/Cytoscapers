@@ -1,0 +1,13 @@
+[package]
+name = "wasm-layout-plugin"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+# Intentionally empty: zero external or host dependencies so the compiled
+# wasm32-unknown-unknown module has literally zero WebAssembly imports.

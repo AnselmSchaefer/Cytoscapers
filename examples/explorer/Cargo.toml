@@ -1,0 +1,22 @@
+[package]
+name = "cytoscapers-explorer"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+cytoscapers = { path = "../../crates/cytoscapers", default-features = false }
+# Must match wasm-tools 1.262.x (see ../../../tender/Cargo.toml).
+wit-bindgen = { version = "=0.63.0", default-features = false, features = ["macros", "realloc"] }
+polder-runtime = { path = "../../../tender/polder/polder-runtime" }
+polder-macros = { path = "../../../tender/polder/polder-macros" }
+
+[profile.release]
+opt-level = 3
+lto = true
+panic = "abort"
+codegen-units = 1
+strip = true

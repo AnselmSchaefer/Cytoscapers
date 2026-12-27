@@ -1,0 +1,62 @@
+{
+  "wasmBytes": 29838,
+  "pluginImports": [],
+  "rejectedImportingModule": {
+    "code": "imports_forbidden",
+    "imports": [
+      "env.leak"
+    ]
+  },
+  "containmentChecks": {
+    "validMode0": "accepted",
+    "nanMode1": {
+      "ok": false,
+      "code": "non_finite_coordinate",
+      "index": 0
+    },
+    "wrongLengthMode2": {
+      "ok": false,
+      "code": "length_mismatch",
+      "expected": 8,
+      "got": 13
+    },
+    "staleRevision": {
+      "ok": false,
+      "code": "revision_mismatch",
+      "expectedRevision": 1,
+      "currentRevision": 2
+    },
+    "stalledInfiniteLoopMode3": {
+      "ok": false,
+      "code": "plugin_timeout_terminated",
+      "elapsedMs": 153.35,
+      "terminateMs": 2.23
+    }
+  },
+  "benchmarks": [
+    {
+      "nodes": 10000,
+      "edges": 20000,
+      "transferBytes": 480000,
+      "samples": 5,
+      "isolatedWorkerTotalMedianMs": 15.86,
+      "wasmCopyInMedianMs": 0.15,
+      "wasmExecMedianMs": 0.17,
+      "wasmCopyOutMedianMs": 0.03,
+      "linkedRustCircleMedianMs": 1.48,
+      "isolatedVsLinkedRatio": 10.7
+    },
+    {
+      "nodes": 50000,
+      "edges": 100000,
+      "transferBytes": 2400000,
+      "samples": 5,
+      "isolatedWorkerTotalMedianMs": 17.35,
+      "wasmCopyInMedianMs": 0.83,
+      "wasmExecMedianMs": 1.2,
+      "wasmCopyOutMedianMs": 0.59,
+      "linkedRustCircleMedianMs": 11.14,
+      "isolatedVsLinkedRatio": 1.6
+    }
+  ]
+}

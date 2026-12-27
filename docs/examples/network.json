@@ -1,0 +1,8 @@
+[
+  { "data": { "id": "a", "score": 0.25 }, "position": { "x": 0, "y": 0 } },
+  { "data": { "id": "b", "score": 0.75 }, "position": { "x": 60, "y": 0 } },
+  { "data": { "id": "c", "score": 0.50 }, "position": { "x": 0, "y": 60 } },
+  { "data": { "id": "e0", "source": "a", "target": "a" } },
+  { "data": { "id": "e1", "source": "a", "target": "b" } },
+  { "data": { "id": "e2", "source": "a", "target": "b" } }
+]

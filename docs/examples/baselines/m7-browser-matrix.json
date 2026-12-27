@@ -1,0 +1,118 @@
+{
+  "generatedAt": "2026-12-27T19:50:04.846Z",
+  "claimPolicy": "Compatibility is claimed ONLY for targets with status === 'passed'.",
+  "results": [
+    {
+      "target": "chromium-missing-gpu",
+      "engine": "Chromium",
+      "status": "passed",
+      "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+      "wasmBytes": 594766,
+      "initMs": 14.2,
+      "frame1RenderMs": 3.1,
+      "gpuFallback": {
+        "webgl2Available": false,
+        "mode": "missing_gpu_cpu_only",
+        "contextLostFired": false,
+        "cpuFallbackOk": true,
+        "renderer": null
+      },
+      "batchedFacade": {
+        "flushedCommands": 3,
+        "wasmBoundaryCalls": 1,
+        "pickAfterBatch": "b"
+      },
+      "csvImport": {
+        "nodes": 3,
+        "edges": 2
+      },
+      "disposalClean": true
+    },
+    {
+      "target": "chromium-webgl2-context-loss",
+      "engine": "Chromium",
+      "status": "passed",
+      "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+      "wasmBytes": 594766,
+      "initMs": 13.5,
+      "frame1RenderMs": 3.8,
+      "gpuFallback": {
+        "webgl2Available": true,
+        "mode": "webgl2_context_loss_cpu_fallback",
+        "contextLostFired": true,
+        "glIsContextLost": true,
+        "cpuFallbackOk": true,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)"
+      },
+      "batchedFacade": {
+        "flushedCommands": 3,
+        "wasmBoundaryCalls": 1,
+        "pickAfterBatch": "b"
+      },
+      "csvImport": {
+        "nodes": 3,
+        "edges": 2
+      },
+      "disposalClean": true
+    },
+    {
+      "target": "firefox-missing-gpu",
+      "engine": "Firefox",
+      "status": "passed",
+      "userAgent": "Mozilla/5.0 (X11; Linux x86_64; rv:164.0) Gecko/20100101 Firefox/164.0",
+      "wasmBytes": 594766,
+      "initMs": 63,
+      "frame1RenderMs": 2,
+      "gpuFallback": {
+        "webgl2Available": false,
+        "mode": "missing_gpu_cpu_only",
+        "contextLostFired": false,
+        "cpuFallbackOk": true,
+        "renderer": null
+      },
+      "batchedFacade": {
+        "flushedCommands": 3,
+        "wasmBoundaryCalls": 1,
+        "pickAfterBatch": "b"
+      },
+      "csvImport": {
+        "nodes": 3,
+        "edges": 2
+      },
+      "disposalClean": true
+    },
+    {
+      "target": "firefox-webgl2-context-loss",
+      "engine": "Firefox",
+      "status": "passed",
+      "userAgent": "Mozilla/5.0 (X11; Linux x86_64; rv:164.0) Gecko/20100101 Firefox/164.0",
+      "wasmBytes": 594766,
+      "initMs": 21,
+      "frame1RenderMs": 2,
+      "gpuFallback": {
+        "webgl2Available": true,
+        "mode": "webgl2_context_loss_cpu_fallback",
+        "contextLostFired": true,
+        "glIsContextLost": true,
+        "cpuFallbackOk": true,
+        "renderer": "Intel(R) HD Graphics, or similar"
+      },
+      "batchedFacade": {
+        "flushedCommands": 3,
+        "wasmBoundaryCalls": 1,
+        "pickAfterBatch": "b"
+      },
+      "csvImport": {
+        "nodes": 3,
+        "edges": 2
+      },
+      "disposalClean": true
+    },
+    {
+      "target": "webkit-probe",
+      "engine": "WebKit",
+      "status": "untested_unavailable",
+      "reason": "WebKit binary present at /home/anselm/.cache/ms-playwright/webkit-2370/pw_run.sh but failed to launch on this host: /home/anselm/.cache/ms-playwright/webkit-2370/minibrowser-gtk/bin/MiniBrowser: error while loading shared libraries: libicudata.so.74: cannot open shared object file: No such file or directory (compatibility NOT claimed)"
+    }
+  ]
+}

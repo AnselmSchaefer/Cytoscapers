@@ -1,0 +1,10 @@
+{
+  "name": "cytoscapers-renderer-comparison",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "cytoscape": "3.35.1",
+    "graphology": "0.26.0",
+    "sigma": "4.1.4"
+  }
+}

@@ -1,0 +1,232 @@
+{
+  "reference": {
+    "library": "cytoscape",
+    "version": "3.35.1",
+    "fixture": "network.json",
+    "unreachableEncoding": "unreachable"
+  },
+  "initial": {
+    "nodes": [
+      "a",
+      "b",
+      "c"
+    ],
+    "edges": [
+      "e0",
+      "e1",
+      "e2"
+    ],
+    "queries": {
+      "a": {
+        "connectedEdges": [
+          "e0",
+          "e1",
+          "e2"
+        ],
+        "degree": 4,
+        "degreeWithoutLoops": 2,
+        "indegree": 1,
+        "indegreeWithoutLoops": 0,
+        "outdegree": 3,
+        "outdegreeWithoutLoops": 2,
+        "neighborhood": [
+          "a",
+          "e0",
+          "b",
+          "e1",
+          "e2"
+        ],
+        "closedNeighborhood": [
+          "a",
+          "e0",
+          "b",
+          "e1",
+          "e2"
+        ]
+      },
+      "b": {
+        "connectedEdges": [
+          "e1",
+          "e2"
+        ],
+        "degree": 2,
+        "degreeWithoutLoops": 2,
+        "indegree": 2,
+        "indegreeWithoutLoops": 2,
+        "outdegree": 0,
+        "outdegreeWithoutLoops": 0,
+        "neighborhood": [
+          "a",
+          "e1",
+          "e2"
+        ],
+        "closedNeighborhood": [
+          "a",
+          "e1",
+          "e2",
+          "b"
+        ]
+      },
+      "c": {
+        "connectedEdges": [],
+        "degree": 0,
+        "degreeWithoutLoops": 0,
+        "indegree": 0,
+        "indegreeWithoutLoops": 0,
+        "outdegree": 0,
+        "outdegreeWithoutLoops": 0,
+        "neighborhood": [],
+        "closedNeighborhood": [
+          "c"
+        ]
+      }
+    },
+    "bfs": {
+      "undirectedFromA": [
+        {
+          "id": "a",
+          "distance": 0
+        },
+        {
+          "id": "b",
+          "distance": 1
+        },
+        {
+          "id": "c",
+          "distance": "unreachable"
+        }
+      ],
+      "directedFromA": [
+        {
+          "id": "a",
+          "distance": 0
+        },
+        {
+          "id": "b",
+          "distance": 1
+        },
+        {
+          "id": "c",
+          "distance": "unreachable"
+        }
+      ],
+      "directedFromB": [
+        {
+          "id": "a",
+          "distance": "unreachable"
+        },
+        {
+          "id": "b",
+          "distance": 0
+        },
+        {
+          "id": "c",
+          "distance": "unreachable"
+        }
+      ]
+    }
+  },
+  "styles": {
+    "initialNodeABackgroundColor": "rgba(86, 105, 147, 1)",
+    "dimmedScoreLt03": [
+      "a"
+    ],
+    "nodeAOpacityAfterDim": 0.15,
+    "nodeAOpacityAfterFaded": 0.12,
+    "nodeCOpacityAfterFaded": 1,
+    "nodeAOpacityAfterUnfade": 0.15
+  },
+  "afterRemoveE0": {
+    "nodes": [
+      "a",
+      "b",
+      "c"
+    ],
+    "edges": [
+      "e2",
+      "e1"
+    ],
+    "nodeA": {
+      "connectedEdges": [
+        "e1",
+        "e2"
+      ],
+      "degree": 2,
+      "degreeWithoutLoops": 2,
+      "indegree": 0,
+      "indegreeWithoutLoops": 0,
+      "outdegree": 2,
+      "outdegreeWithoutLoops": 2,
+      "neighborhood": [
+        "b",
+        "e1",
+        "e2"
+      ],
+      "closedNeighborhood": [
+        "b",
+        "e1",
+        "e2",
+        "a"
+      ]
+    }
+  },
+  "afterRemoveB": {
+    "removedOrder": [
+      "e2",
+      "e1",
+      "b"
+    ],
+    "nodes": [
+      "a",
+      "c"
+    ],
+    "edges": [],
+    "nodeA": {
+      "connectedEdges": [],
+      "degree": 0,
+      "degreeWithoutLoops": 0,
+      "indegree": 0,
+      "indegreeWithoutLoops": 0,
+      "outdegree": 0,
+      "outdegreeWithoutLoops": 0,
+      "neighborhood": [],
+      "closedNeighborhood": [
+        "a"
+      ]
+    }
+  },
+  "afterRestoreB": {
+    "nodes": [
+      "a",
+      "c",
+      "b"
+    ],
+    "edges": [
+      "e2",
+      "e1"
+    ],
+    "nodeA": {
+      "connectedEdges": [
+        "e2",
+        "e1"
+      ],
+      "degree": 2,
+      "degreeWithoutLoops": 2,
+      "indegree": 0,
+      "indegreeWithoutLoops": 0,
+      "outdegree": 2,
+      "outdegreeWithoutLoops": 2,
+      "neighborhood": [
+        "b",
+        "e2",
+        "e1"
+      ],
+      "closedNeighborhood": [
+        "b",
+        "e2",
+        "e1",
+        "a"
+      ]
+    }
+  }
+}

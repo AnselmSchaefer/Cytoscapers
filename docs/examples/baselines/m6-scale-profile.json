@@ -1,0 +1,344 @@
+{
+  "viewportCss": [
+    814,
+    432
+  ],
+  "workloads": [
+    {
+      "name": "explorer_10k_unlabelled",
+      "labelled": false,
+      "nodes": 10000,
+      "edges": 12375,
+      "avgDegree": 2.48,
+      "longEdgePct": 0.0,
+      "loadMs": 1.48,
+      "retainedSceneKb": 10711,
+      "visibleLabelsFit": 0,
+      "visibleLabelsZoomed": 0,
+      "fullFitFrame": {
+        "samples": 15,
+        "medianMs": 3.12,
+        "p95Ms": 3.19
+      },
+      "cachedFilterFrame": {
+        "samples": 15,
+        "medianMs": 1.55,
+        "p95Ms": 1.73
+      },
+      "highlightFrame": {
+        "samples": 15,
+        "medianMs": 3.8,
+        "p95Ms": 4.36
+      },
+      "hopsFrame": {
+        "samples": 15,
+        "medianMs": 1.89,
+        "p95Ms": 2.27
+      },
+      "zoomedFullFrame": {
+        "samples": 15,
+        "medianMs": 1.68,
+        "p95Ms": 2.59
+      },
+      "zoomedIndexedDetail": {
+        "samples": 15,
+        "medianMs": 1.68,
+        "p95Ms": 2.38
+      },
+      "zoomedGesturePreview": {
+        "samples": 15,
+        "medianMs": 1.72,
+        "p95Ms": 1.92
+      },
+      "adaptiveBalancedFit": {
+        "samples": 15,
+        "medianMs": 1.25,
+        "p95Ms": 1.58
+      },
+      "adaptiveFastOverviewFit": {
+        "samples": 15,
+        "medianMs": 2.61,
+        "p95Ms": 3.49
+      },
+      "pickNode": {
+        "samples": 20,
+        "medianMs": 0.0,
+        "p95Ms": 0.0
+      }
+    },
+    {
+      "name": "explorer_50k_unlabelled",
+      "labelled": false,
+      "nodes": 50000,
+      "edges": 62220,
+      "avgDegree": 2.49,
+      "longEdgePct": 0.0,
+      "loadMs": 6.14,
+      "retainedSceneKb": 14960,
+      "visibleLabelsFit": 0,
+      "visibleLabelsZoomed": 0,
+      "fullFitFrame": {
+        "samples": 11,
+        "medianMs": 7.42,
+        "p95Ms": 8.0
+      },
+      "cachedFilterFrame": {
+        "samples": 11,
+        "medianMs": 5.03,
+        "p95Ms": 5.7
+      },
+      "highlightFrame": {
+        "samples": 11,
+        "medianMs": 11.52,
+        "p95Ms": 12.1
+      },
+      "hopsFrame": {
+        "samples": 11,
+        "medianMs": 7.1,
+        "p95Ms": 7.73
+      },
+      "zoomedFullFrame": {
+        "samples": 11,
+        "medianMs": 3.2,
+        "p95Ms": 3.4
+      },
+      "zoomedIndexedDetail": {
+        "samples": 11,
+        "medianMs": 2.41,
+        "p95Ms": 2.53
+      },
+      "zoomedGesturePreview": {
+        "samples": 11,
+        "medianMs": 2.59,
+        "p95Ms": 3.15
+      },
+      "adaptiveBalancedFit": {
+        "samples": 11,
+        "medianMs": 6.1,
+        "p95Ms": 6.6
+      },
+      "adaptiveFastOverviewFit": {
+        "samples": 11,
+        "medianMs": 4.87,
+        "p95Ms": 5.86
+      },
+      "pickNode": {
+        "samples": 20,
+        "medianMs": 0.0,
+        "p95Ms": 0.0
+      }
+    },
+    {
+      "name": "multicluster_10k_labelled",
+      "labelled": true,
+      "nodes": 10000,
+      "edges": 21403,
+      "avgDegree": 4.28,
+      "longEdgePct": 5.06,
+      "loadMs": 1.85,
+      "retainedSceneKb": 14452,
+      "visibleLabelsFit": 5,
+      "visibleLabelsZoomed": 143,
+      "fullFitFrame": {
+        "samples": 15,
+        "medianMs": 6.22,
+        "p95Ms": 7.06
+      },
+      "cachedFilterFrame": {
+        "samples": 15,
+        "medianMs": 2.54,
+        "p95Ms": 3.52
+      },
+      "highlightFrame": {
+        "samples": 15,
+        "medianMs": 7.72,
+        "p95Ms": 8.47
+      },
+      "hopsFrame": {
+        "samples": 15,
+        "medianMs": 3.06,
+        "p95Ms": 3.92
+      },
+      "zoomedFullFrame": {
+        "samples": 15,
+        "medianMs": 8.76,
+        "p95Ms": 9.03
+      },
+      "zoomedIndexedDetail": {
+        "samples": 15,
+        "medianMs": 5.9,
+        "p95Ms": 6.17
+      },
+      "zoomedGesturePreview": {
+        "samples": 15,
+        "medianMs": 6.05,
+        "p95Ms": 6.32
+      },
+      "adaptiveBalancedFit": {
+        "samples": 15,
+        "medianMs": 1.31,
+        "p95Ms": 2.23
+      },
+      "adaptiveFastOverviewFit": {
+        "samples": 15,
+        "medianMs": 5.0,
+        "p95Ms": 6.71
+      },
+      "pickNode": {
+        "samples": 20,
+        "medianMs": 0.0,
+        "p95Ms": 0.0
+      }
+    },
+    {
+      "name": "multicluster_50k_labelled",
+      "labelled": true,
+      "nodes": 50000,
+      "edges": 107117,
+      "avgDegree": 4.28,
+      "longEdgePct": 4.64,
+      "loadMs": 7.37,
+      "retainedSceneKb": 33271,
+      "visibleLabelsFit": 3,
+      "visibleLabelsZoomed": 169,
+      "fullFitFrame": {
+        "samples": 11,
+        "medianMs": 25.05,
+        "p95Ms": 25.82
+      },
+      "cachedFilterFrame": {
+        "samples": 11,
+        "medianMs": 6.89,
+        "p95Ms": 7.78
+      },
+      "highlightFrame": {
+        "samples": 11,
+        "medianMs": 32.14,
+        "p95Ms": 33.87
+      },
+      "hopsFrame": {
+        "samples": 11,
+        "medianMs": 11.38,
+        "p95Ms": 12.62
+      },
+      "zoomedFullFrame": {
+        "samples": 11,
+        "medianMs": 31.07,
+        "p95Ms": 31.27
+      },
+      "zoomedIndexedDetail": {
+        "samples": 11,
+        "medianMs": 13.06,
+        "p95Ms": 13.21
+      },
+      "zoomedGesturePreview": {
+        "samples": 11,
+        "medianMs": 13.14,
+        "p95Ms": 14.27
+      },
+      "adaptiveBalancedFit": {
+        "samples": 11,
+        "medianMs": 9.47,
+        "p95Ms": 9.85
+      },
+      "adaptiveFastOverviewFit": {
+        "samples": 11,
+        "medianMs": 5.87,
+        "p95Ms": 6.05
+      },
+      "pickNode": {
+        "samples": 20,
+        "medianMs": 0.0,
+        "p95Ms": 0.0
+      }
+    },
+    {
+      "name": "explorer_1m_stress",
+      "labelled": false,
+      "nodes": 1000000,
+      "edges": 1248750,
+      "avgDegree": 2.5,
+      "longEdgePct": 0.0,
+      "loadMs": 125.14,
+      "retainedSceneKb": 116026,
+      "visibleLabelsFit": 0,
+      "visibleLabelsZoomed": 0,
+      "fullFitFrame": {
+        "samples": 5,
+        "medianMs": 72.08,
+        "p95Ms": 79.81
+      },
+      "cachedFilterFrame": {
+        "samples": 5,
+        "medianMs": 64.01,
+        "p95Ms": 64.28
+      },
+      "highlightFrame": {
+        "samples": 5,
+        "medianMs": 190.85,
+        "p95Ms": 191.13
+      },
+      "hopsFrame": {
+        "samples": 5,
+        "medianMs": 110.18,
+        "p95Ms": 111.03
+      },
+      "zoomedFullFrame": {
+        "samples": 5,
+        "medianMs": 12.62,
+        "p95Ms": 12.66
+      },
+      "zoomedIndexedDetail": {
+        "samples": 5,
+        "medianMs": 5.36,
+        "p95Ms": 5.48
+      },
+      "zoomedGesturePreview": {
+        "samples": 5,
+        "medianMs": 5.39,
+        "p95Ms": 5.49
+      },
+      "adaptiveBalancedFit": {
+        "samples": 5,
+        "medianMs": 7.29,
+        "p95Ms": 8.37
+      },
+      "adaptiveFastOverviewFit": {
+        "samples": 5,
+        "medianMs": 6.4,
+        "p95Ms": 7.2
+      },
+      "pickNode": {
+        "samples": 20,
+        "medianMs": 0.0,
+        "p95Ms": 0.0
+      }
+    }
+  ],
+  "layoutInteractivity": [
+    {
+      "nodes": 1000,
+      "edges": 1210,
+      "singleStepMs": {
+        "samples": 10,
+        "medianMs": 0.59,
+        "p95Ms": 0.6
+      },
+      "fullForceLayoutOnlyMs": 33.12,
+      "applyAndRenderMs": 1.83,
+      "endToEndMs": 34.95
+    },
+    {
+      "nodes": 5000,
+      "edges": 6161,
+      "singleStepMs": {
+        "samples": 10,
+        "medianMs": 3.98,
+        "p95Ms": 3.98
+      },
+      "fullForceLayoutOnlyMs": 250.82,
+      "applyAndRenderMs": 4.67,
+      "endToEndMs": 255.48
+    }
+  ]
+}

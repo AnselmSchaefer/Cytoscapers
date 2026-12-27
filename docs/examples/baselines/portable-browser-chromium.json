@@ -1,0 +1,30 @@
+{
+  "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+  "hasNativeWasmComponent": false,
+  "wasmBytes": 360580,
+  "initMs": 5.9,
+  "loadMs": 3,
+  "nodes": 3,
+  "edges": 3,
+  "pickBefore": "b",
+  "pickOldPosAfterPan": null,
+  "pickNewPosAfterPan": "b",
+  "panChangedPixels": true,
+  "frame1RenderMs": 1.8,
+  "frame2BufferBytes": 1024000,
+  "v2StillRenderedAfterV1Dispose": true,
+  "noFramePresentedForDisposedV1": true,
+  "liveViews": 0,
+  "liveListeners": 0,
+  "liveFrames": 0,
+  "cancelledFrames": 101,
+  "retainedBytes": 0,
+  "pixelCopies": 104,
+  "pixelBytesCopied": 24447488,
+  "hostCallsPerFrame": 2,
+  "missingBindingsVsTender": [
+    "Core-Wasm C ABI requires manual linear-memory alloc/dealloc and UTF-8 encode/decode for string IDs and JSON",
+    "No zero-JS native WIT component imports (requires ~180 lines of host.js glue)",
+    "One linear-memory copy (clamped.set) + putImageData per frame (same 2-call boundary as Tenon Screen::present)"
+  ]
+}

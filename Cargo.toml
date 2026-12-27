@@ -1,0 +1,27 @@
+[workspace]
+members = [
+    "crates/cytoscapers",
+    "examples/headless-consumer",
+    "examples/portable-browser",
+    "examples/degree-extension",
+    "examples/webgl2-experiment",
+    "examples/multigraph-editor",
+    "examples/layout-bench",
+    "examples/scale-bench",
+    "examples/wasm-layout-plugin",
+]
+exclude = [
+    "examples/explorer",
+]
+resolver = "3"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+repository = "https://github.com/cytoscapers/cytoscapers"
+
+[workspace.dependencies]
+cytoscapers = { path = "crates/cytoscapers" }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"

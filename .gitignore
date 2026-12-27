@@ -1,0 +1,5 @@
+target/
+node_modules/
+examples/explorer/web/graph.wasm
+*.ndjson
+!docs/examples/renderers/firefox.ndjson

@@ -1,0 +1,300 @@
+{
+  "reference": {
+    "library": "cytoscape",
+    "version": "3.35.1"
+  },
+  "elements": [
+    {
+      "data": {
+        "id": "lo_clamp",
+        "score": -0.5
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "data": {
+        "id": "at_lo",
+        "score": 0
+      },
+      "position": {
+        "x": 20,
+        "y": 0
+      }
+    },
+    {
+      "data": {
+        "id": "quarter",
+        "score": 0.25
+      },
+      "position": {
+        "x": 40,
+        "y": 0
+      },
+      "classes": "dim faded"
+    },
+    {
+      "data": {
+        "id": "half",
+        "score": 0.5
+      },
+      "position": {
+        "x": 60,
+        "y": 0
+      },
+      "classes": "faded dim"
+    },
+    {
+      "data": {
+        "id": "at_hi",
+        "score": 1
+      },
+      "position": {
+        "x": 80,
+        "y": 0
+      }
+    },
+    {
+      "data": {
+        "id": "hi_clamp",
+        "score": 2.5
+      },
+      "position": {
+        "x": 100,
+        "y": 0
+      }
+    },
+    {
+      "data": {
+        "id": "missing"
+      },
+      "position": {
+        "x": 120,
+        "y": 0
+      }
+    },
+    {
+      "data": {
+        "id": "null_val",
+        "score": null
+      },
+      "position": {
+        "x": 140,
+        "y": 0
+      }
+    },
+    {
+      "data": {
+        "id": "non_numeric",
+        "score": "abc"
+      },
+      "position": {
+        "x": 160,
+        "y": 0
+      }
+    },
+    {
+      "data": {
+        "id": "e0",
+        "source": "at_lo",
+        "target": "at_hi",
+        "weight": 0.5
+      },
+      "classes": "faded"
+    }
+  ],
+  "normalOrder": {
+    "nodes": {
+      "lo_clamp": {
+        "backgroundColorRgb": [
+          43,
+          131,
+          186
+        ],
+        "opacity": 0.6,
+        "width": 8
+      },
+      "at_lo": {
+        "backgroundColorRgb": [
+          43,
+          131,
+          186
+        ],
+        "opacity": 0.6,
+        "width": 8
+      },
+      "quarter": {
+        "backgroundColorRgb": [
+          86,
+          105,
+          147
+        ],
+        "opacity": 0.12,
+        "width": 12
+      },
+      "half": {
+        "backgroundColorRgb": [
+          129,
+          78,
+          107
+        ],
+        "opacity": 0.12,
+        "width": 16
+      },
+      "at_hi": {
+        "backgroundColorRgb": [
+          215,
+          25,
+          28
+        ],
+        "opacity": 1,
+        "width": 24
+      },
+      "hi_clamp": {
+        "backgroundColorRgb": [
+          215,
+          25,
+          28
+        ],
+        "opacity": 1,
+        "width": 24
+      },
+      "missing": {
+        "backgroundColorRgb": [
+          153,
+          153,
+          153
+        ],
+        "opacity": 1,
+        "width": 8
+      },
+      "null_val": {
+        "backgroundColorRgb": [
+          153,
+          153,
+          153
+        ],
+        "opacity": 0.6,
+        "width": 30
+      },
+      "non_numeric": {
+        "backgroundColorRgb": [
+          153,
+          153,
+          153
+        ],
+        "opacity": 1,
+        "width": 30
+      }
+    },
+    "edges": {
+      "e0": {
+        "lineColorRgb": [
+          180,
+          180,
+          180
+        ],
+        "opacity": 0.12,
+        "width": 3
+      }
+    }
+  },
+  "reversedOrder": {
+    "nodes": {
+      "lo_clamp": {
+        "backgroundColorRgb": [
+          43,
+          131,
+          186
+        ],
+        "opacity": 1,
+        "width": 8
+      },
+      "at_lo": {
+        "backgroundColorRgb": [
+          43,
+          131,
+          186
+        ],
+        "opacity": 1,
+        "width": 8
+      },
+      "quarter": {
+        "backgroundColorRgb": [
+          86,
+          105,
+          147
+        ],
+        "opacity": 0.15,
+        "width": 12
+      },
+      "half": {
+        "backgroundColorRgb": [
+          129,
+          78,
+          107
+        ],
+        "opacity": 0.15,
+        "width": 16
+      },
+      "at_hi": {
+        "backgroundColorRgb": [
+          215,
+          25,
+          28
+        ],
+        "opacity": 1,
+        "width": 24
+      },
+      "hi_clamp": {
+        "backgroundColorRgb": [
+          215,
+          25,
+          28
+        ],
+        "opacity": 1,
+        "width": 24
+      },
+      "missing": {
+        "backgroundColorRgb": [
+          153,
+          153,
+          153
+        ],
+        "opacity": 1,
+        "width": 8
+      },
+      "null_val": {
+        "backgroundColorRgb": [
+          153,
+          153,
+          153
+        ],
+        "opacity": 1,
+        "width": 30
+      },
+      "non_numeric": {
+        "backgroundColorRgb": [
+          153,
+          153,
+          153
+        ],
+        "opacity": 1,
+        "width": 30
+      }
+    },
+    "edges": {
+      "e0": {
+        "lineColorRgb": [
+          180,
+          180,
+          180
+        ],
+        "opacity": 0.12,
+        "width": 3
+      }
+    }
+  }
+}
