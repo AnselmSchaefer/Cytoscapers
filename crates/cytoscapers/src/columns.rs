@@ -25,6 +25,8 @@ pub struct ColumnarInput {
     pub edge_ids: Option<Vec<String>>,
     /// Optional dense `f64` node columns (for example `"score"`), each of length `node_count`.
     pub node_f64_columns: BTreeMap<String, Vec<f64>>,
+    /// Optional dense `i64` node columns (for example database IDs `"db_id"`), each of length `node_count`.
+    pub node_i64_columns: BTreeMap<String, Vec<i64>>,
 }
 
 impl ColumnarInput {
@@ -38,12 +40,19 @@ impl ColumnarInput {
             node_ids: None,
             edge_ids: None,
             node_f64_columns: BTreeMap::new(),
+            node_i64_columns: BTreeMap::new(),
         }
     }
 
     /// Attaches a dense `f64` node property column (for example `"score"`).
     pub fn with_node_f64_column(mut self, name: impl Into<String>, values: Vec<f64>) -> Self {
         self.node_f64_columns.insert(name.into(), values);
+        self
+    }
+
+    /// Attaches a dense `i64` node property column (for example database IDs without string allocation).
+    pub fn with_node_i64_column(mut self, name: impl Into<String>, values: Vec<i64>) -> Self {
+        self.node_i64_columns.insert(name.into(), values);
         self
     }
 
@@ -111,6 +120,16 @@ impl ColumnarInput {
                 return Err(GraphError::InvalidColumnInput {
                     message: format!(
                         "node f64 column '{name}' length ({}) does not match node count ({n})",
+                        col.len()
+                    ),
+                });
+            }
+        }
+        for (name, col) in &self.node_i64_columns {
+            if col.len() != n {
+                return Err(GraphError::InvalidColumnInput {
+                    message: format!(
+                        "node i64 column '{name}' length ({}) does not match node count ({n})",
                         col.len()
                     ),
                 });

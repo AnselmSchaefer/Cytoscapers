@@ -40,11 +40,13 @@
 
 mod algorithms;
 mod columns;
+pub mod compact;
 mod csv;
 mod edit;
 mod error;
 mod events;
 mod extension;
+mod force_sim;
 mod geometry;
 mod graph;
 mod history;
@@ -66,6 +68,7 @@ mod topology;
 mod value;
 mod view;
 mod viewport;
+pub mod wire;
 
 pub use algorithms::{
     BetweennessOptions, BetweennessResult, DijkstraResult, PageRankOptions, PageRankResult,
@@ -81,6 +84,7 @@ pub use extension::{
     GraphExtension, LINKED_EXTENSION_ABI_VERSION, PluginLayoutRequest, PluginLayoutResponse,
     PluginLimits, validate_plugin_layout_response,
 };
+pub use force_sim::{ForceSim, incidence};
 pub use geometry::{
     ArrowShape, CurveStyle, DrawLayer, EdgeCurve, EdgeGeometry, NodeGeometry, NodeShape,
     arrow_vertices,

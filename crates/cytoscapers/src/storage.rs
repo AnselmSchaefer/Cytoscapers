@@ -337,6 +337,13 @@ impl ColumnStore {
             .insert(key, ColumnKind::F64(TypedColumn::from_dense(values)));
     }
 
+    pub(crate) fn insert_dense_i64(&mut self, key: String, values: Vec<i64>) {
+        debug_assert_eq!(values.len(), self.len);
+        self.untyped_keys.remove(&key);
+        self.columns
+            .insert(key, ColumnKind::I64(TypedColumn::from_dense(values)));
+    }
+
     pub(crate) fn push_row(&mut self) {
         self.len += 1;
         for col in self.columns.values_mut() {

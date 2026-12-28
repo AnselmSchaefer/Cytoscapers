@@ -284,6 +284,9 @@ impl Graph {
         for (col_name, values) in input.node_f64_columns {
             node_columns.insert_dense_f64(col_name, values);
         }
+        for (col_name, values) in input.node_i64_columns {
+            node_columns.insert_dense_i64(col_name, values);
+        }
 
         let mut graph = Self {
             id,

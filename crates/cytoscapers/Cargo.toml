@@ -8,6 +8,8 @@ description = "Headless Rust graph core for Cytoscapers with typed handles, colu
 [features]
 default = ["json"]
 json = ["dep:serde", "dep:serde_json"]
+# Enables multi-threaded native execution for `ForceSim` using `std::thread::scope` (no extra crates).
+parallel = []
 
 [dependencies]
 serde = { workspace = true, optional = true }

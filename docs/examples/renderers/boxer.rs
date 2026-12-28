@@ -1,16 +1,20 @@
-//! Test adapter around Boxer's production rasterizer. Only the benchmark
-//! supplies positions and timestamps. No layout or application UI runs here.
+//! Test adapter around the unified Cytoscapers/Boxer production rasterizer.
+//! Only the benchmark supplies positions and timestamps. No layout or application UI runs here.
 #![allow(dead_code)]
-extern crate self as boxer_layout;
-#[path = "../../../../Boxer/layout/src/adjacency.rs"]
+#[path = "../../../crates/cytoscapers/src/force_sim/adjacency.rs"]
 mod adjacency;
-pub use adjacency::incidence;
-#[path = "../../../../Boxer/app/src/graph.rs"]
+mod force_sim {
+    pub use super::adjacency::incidence;
+}
+#[path = "../../../crates/cytoscapers/src/compact/graph.rs"]
 mod graph;
-#[path = "../../../../Boxer/app/src/hit.rs"]
+#[path = "../../../crates/cytoscapers/src/compact/hit.rs"]
 mod hit;
-#[path = "../../../../Boxer/app/src/render.rs"]
+#[path = "../../../crates/cytoscapers/src/compact/render.rs"]
 mod render;
+
+use graph::CompactGraph as Graph;
+use render::CompactFrame as Frame;
 
 use std::cell::RefCell;
 
@@ -20,7 +24,7 @@ struct State {
     y: Vec<f64>,
     src: Vec<u32>,
     dst: Vec<u32>,
-    scene: Option<(graph::Graph, render::Frame)>,
+    scene: Option<(Graph, Frame)>,
 }
 
 thread_local!(static STATE: RefCell<State> = RefCell::default());
@@ -54,14 +58,14 @@ pub fn init(w: usize, h: usize, scale: f64) {
         let colors = (0..s.x.len())
             .map(|i| [0x1666ba, 0x22bb8c, 0xdc2378, 0xe9a323][i % 4])
             .collect();
-        let g = graph::Graph::new(
+        let g = Graph::new(
             coords(&s.x),
             coords(&s.y),
             colors,
             std::mem::take(&mut s.src),
             std::mem::take(&mut s.dst),
         );
-        s.scene = Some((g, render::Frame::new(w, h)));
+        s.scene = Some((g, Frame::new(w, h)));
     });
 }
 
